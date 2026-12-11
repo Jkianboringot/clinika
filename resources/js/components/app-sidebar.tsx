@@ -40,9 +40,7 @@ export function AppSidebar() {
         { title: 'Patient', href: '/patients', icon: UsersRound, permission: 'patients.view' },
         { title: 'Appointment', href: '/appointments', icon: TicketCheck, permission: 'appointments.view' },
         // staff only: the patient guard also has appointments.update, so hide it from patients
-        ...(isPatient
-            ? []
-            : [{ title: 'Approvals', href: '/appointment-approvals', icon: ClipboardCheck, permission: 'appointments.update' }]),
+       
         { title: 'Treatment', href: '/treatments', icon: Stethoscope, permission: 'treatments.view' },
         { title: 'Inventory', href: '/inventories', icon: PackagePlus, permission: 'inventory.view' },
         { title: 'User', href: '/users', icon: FileUser, permission: 'users.view' },

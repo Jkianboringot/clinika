@@ -150,7 +150,7 @@ export default function Dashboard({
                         icon="⏳"
                         accent="border-l-neutral-500"
                         iconBg="bg-neutral-100 dark:bg-neutral-800"
-                        hint="Awaiting confirmation"
+                        hint="Pending"
                     />
                     <SummaryCard
                         label="Low Stock Items"

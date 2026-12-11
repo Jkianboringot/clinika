@@ -50,7 +50,7 @@ function paginationLabel(label: string) {
 function formatPrice(price: number | string) {
     const value = typeof price === 'string' ? parseFloat(price) : price;
     if (Number.isNaN(value)) return '—';
-    return `$${value.toFixed(2)}`;
+    return `₱${value.toFixed(2)}`;
 }
 
 function formatDuration(duration: number | null) {

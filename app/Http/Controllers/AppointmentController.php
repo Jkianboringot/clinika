@@ -74,7 +74,6 @@ class AppointmentController extends Controller
                 'procedure:id,name',
                 'dentist:id,name',
             ])
-            ->where('is_approve', IsApproveEnum::Approve->value)
             ->when(
                 $request->string('search')->trim(),
                 fn ($query, $search) => $query->whereHas(

@@ -70,7 +70,7 @@ function StatusBadge({ appt }: { appt: AppointmentRow }) {
     if (approve === 'pending') {
         return (
             <span className="inline-flex items-center rounded-full bg-yellow-50 px-2.5 py-1 text-xs font-semibold text-yellow-700 ring-1 ring-inset ring-yellow-200">
-                Awaiting confirmation
+                Pending
             </span>
         );
     }
